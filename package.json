@@ -2,6 +2,7 @@
   "name": "@intechstudio/grid-protocol",
   "version": "1.20261104.1458",
   "description": "Grid protocol descriptors automatically generated from the grid-fw repository!",
+  "license": "Apache-2.0",
   "scripts": {
     "test": "vitest run",
     "clean": "rm -rf dist",
