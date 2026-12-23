@@ -1,6 +1,6 @@
 {
   "name": "@intechstudio/grid-protocol",
-  "version": "1.20261208.1451",
+  "version": "1.20261223.1501",
   "description": "Grid protocol descriptors automatically generated from the grid-fw repository!",
   "license": "Apache-2.0",
   "scripts": {
